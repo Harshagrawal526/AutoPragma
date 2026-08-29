@@ -182,6 +182,15 @@ AutoPragma/
   A wrong positive on real code means a data race, so any output needs human or static-analysis
   review before it is acted on.
 
+## License
+
+The code in this repository is released under the [MIT License](LICENSE). The published model
+weights carry the same license.
+
+This does not extend to the contents of `data/`. Those loops come from the `open-omp-plus` corpus
+and the source projects it was assembled from, and remain under their original terms. The benchmark
+suites used for evaluation (NAS, PolyBench, SPEC OMP) are likewise the property of their authors.
+
 ## Credits
 
 Developed during an internship at C-DAC Bangalore (March–September 2025). Benchmark suites are the
